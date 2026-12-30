@@ -1,9 +1,11 @@
-<picture>
+<a href="https://zeekz.world"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
   <img src="assets/wordmark-light.svg" alt="Zeekz" width="100%">
-</picture>
+</picture></a>
 
-### I make iPhone apps, and small tools when I need one.
+### Independent designer and developer
+
+[zeekz.world](https://zeekz.world)
 
 <br>
 
