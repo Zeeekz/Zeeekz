@@ -17,10 +17,13 @@ End-to-end encrypted, with no phone number and no email. Free, and the app is op
 
 <br>
 
-### x-tractor
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/x-tractor-dark.svg">
+  <img src="assets/x-tractor-light.svg" alt="X-Tractor" width="420">
+</picture>
 
 Saves videos and images from public X posts. One Python file, no login and nothing else to install.
 
 [Try it](https://github.com/Zeeekz/x-tractor)
 
-<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/menu.png" alt="The x-tractor menu, with options to download one URL or several." width="100%"></a>
+<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/menu.png" alt="The X-Tractor menu, with options to download one URL or several." width="100%"></a>
