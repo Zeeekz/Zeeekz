@@ -24,7 +24,3 @@ Saves videos and images from public X posts. One Python file, no login and nothi
 [Try it](https://github.com/Zeeekz/x-tractor)
 
 <a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/menu.png" alt="The x-tractor menu, with options to download one URL or several." width="100%"></a>
-
-<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/download.png" alt="x-tractor saving the video from a post." width="100%"></a>
-
-<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/formats.png" alt="x-tractor listing the video sizes available for a post." width="100%"></a>
