@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-  <img src="assets/wordmark-light.svg" alt="Zeekz" width="100%">
-</picture>
-
 ### Independent designer and developer
 
 [zeekz.world](https://zeekz.world)

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" role="img" aria-label="Zeekz">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1040" y2="218"><stop stop-color="#45e6d2"/><stop offset="1" stop-color="#6f7dff"/></linearGradient>
-<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="218" x2="0" y2="344"><stop stop-color="#fff" stop-opacity="0.42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="356"><rect y="218" width="1200" height="138" fill="url(#f)"/></mask>
-<path id="z" d="M86.5 4.0L276.5 4.0L255.5 56.0L95.0 166.0L211.0 166.0L190.0 218.0L0.0 218.0L21.0 166.0L181.5 56.0L65.5 56.0ZM298.5 4.0L476.5 4.0L455.5 56.0L329.5 56.0L316.5 88.0L420.5 88.0L401.9 134.0L297.9 134.0L285.0 166.0L411.0 166.0L390.0 218.0L212.0 218.0ZM498.5 4.0L676.5 4.0L655.5 56.0L529.5 56.0L516.5 88.0L620.5 88.0L601.9 134.0L497.9 134.0L485.0 166.0L611.0 166.0L590.0 218.0L412.0 218.0ZM698.5 4.0L750.5 4.0L664.0 218.0L612.0 218.0ZM714.1 93.9L820.5 4.0L888.5 4.0L678.9 181.2ZM720.0 146.4L776.1 99.0L806.0 218.0L738.0 218.0ZM914.5 4.0L1104.5 4.0L1083.5 56.0L923.0 166.0L1039.0 166.0L1018.0 218.0L828.0 218.0L849.0 166.0L1009.5 56.0L893.5 56.0Z"/></defs>
-<style>.s{transform-origin:0 218px;transform:skewX(38deg) scaleY(-.62);animation:s 3.2s cubic-bezier(.3,0,.15,1) .3s backwards}@keyframes s{from{transform:skewX(-30deg) scaleY(-.1)}}@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
-<g mask="url(#m)"><use href="#z" class="s" fill="url(#g)"/></g>
-<use href="#z" fill="url(#g)"/>
-</svg>
