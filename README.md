@@ -1,7 +1,7 @@
-<a href="https://zeekz.world"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
   <img src="assets/wordmark-light.svg" alt="Zeekz" width="100%">
-</picture></a>
+</picture>
 
 ### Independent designer and developer
 
@@ -19,6 +19,12 @@ End-to-end encrypted, with no phone number and no email. Free, and the app is op
 
 ### x-tractor
 
-Saves videos from public X posts. One Python file, no login and nothing else to install.
+Saves videos and images from public X posts. One Python file, no login and nothing else to install.
 
 [Try it](https://github.com/Zeeekz/x-tractor)
+
+<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/menu.png" alt="The x-tractor menu, with options to download one URL or several." width="100%"></a>
+
+<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/download.png" alt="x-tractor saving the video from a post." width="100%"></a>
+
+<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/formats.png" alt="x-tractor listing the video sizes available for a post." width="100%"></a>
