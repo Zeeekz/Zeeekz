@@ -4,21 +4,12 @@
 
 <br>
 
-<a href="https://pulshade.com"><img src="assets/pulshade.svg" alt="Pulshade: just say hi. A private messenger for iPhone." width="100%"></a>
-
-End-to-end encrypted, with no phone number and no email. Free, and the app is open source.
-
-[Get it on the App Store](https://apps.apple.com/app/pulshade/id6830672556) or [read the code](https://github.com/Zeeekz/pulshade)
+<a href="https://pulshade.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pulshade-dark.svg"><img src="assets/pulshade-light.svg" alt="Pulshade" width="233"></picture></a>
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/x-tractor-dark.svg">
-  <img src="assets/x-tractor-light.svg" alt="X-Tractor" width="420">
-</picture>
+<a href="https://github.com/Zeeekz/x-tractor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/x-tractor-dark.svg"><img src="assets/x-tractor-light.svg" alt="X-Tractor" width="240"></picture></a>
 
-Saves videos and images from public X posts. One Python file, no login and nothing else to install.
+<br>
 
-[Try it](https://github.com/Zeeekz/x-tractor)
-
-<a href="https://github.com/Zeeekz/x-tractor"><img src="https://raw.githubusercontent.com/Zeeekz/x-tractor/main/screenshots/menu.png" alt="The X-Tractor menu, with options to download one URL or several." width="100%"></a>
+<a href="https://github.com/Zeeekz/yt-xtractor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yt-xtractor-dark.svg"><img src="assets/yt-xtractor-light.svg" alt="YT-XTractor" width="305"></picture></a>
